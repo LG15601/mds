@@ -1,0 +1,8 @@
+{
+  "name": "MDS Heating - Intelligent CRM",
+  "description": "A demonstration of an intelligent SaaS platform for MDS Heating, featuring dedicated AI agents for every role in the company, from the CEO to field technicians. This CRM leverages Gemini for advanced analytics, operational efficiency, and real-time assistance.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
